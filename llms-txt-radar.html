@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>llms-txt-radar — GEO/AEO &amp; llms.txt Readiness Auditor | VerveGrid</title>
+<meta name="description" content="llms-txt-radar is a local-first CLI and GitHub Action for GEO/AEO readiness, llms.txt validation and generation, and white-label agency reports.">
+<link rel="stylesheet" href="styles.css">
+</head><body>
+<header class="top"><div class="wrap">
+<a class="logo" href="index.html">Verve<span>Grid</span></a>
+<nav>
+<a href="verveguard.html">VerveGuard</a>
+<a href="llms-txt-radar.html" class="active">llms-txt-radar</a>
+<a href="index.html#pricing">Pricing</a>
+<a href="index.html#faq">FAQ</a>
+<a href="index.html#support">Support</a>
+</nav></div></header>
+<main>
+<section class="hero"><div class="wrap">
+<span class="badge teal">VerveGrid GEO/AEO Tools · CLI + GitHub Action</span>
+<h1>llms-txt-radar — audit &amp; deliver white-label AI search (GEO) reports in seconds</h1>
+<p class="sub">Check <code>robots.txt</code> rules for GPTBot, ClaudeBot, PerplexityBot, Google-Extended and others, validate and generate <code>llms.txt</code>, audit JSON-LD, and enforce CI GEO score gates. Runs locally, zero telemetry.</p>
+<a class="btn teal" href="#pricing">See pricing</a><a class="btn ghost" href="#usage">Usage examples</a>
+</div></section>
+
+<section><div class="wrap">
+<div class="section-head"><h2>What it checks (free CLI)</h2></div>
+<div class="grid">
+<div class="card"><h3>AI crawler policy</h3><p>Reads <code>robots.txt</code> access rules for <code>GPTBot</code>, <code>ChatGPT-User</code>, <code>ClaudeBot</code>, <code>PerplexityBot</code>, <code>Google-Extended</code>, <code>GrokBot</code>, <code>CCBot</code> and <code>Bytespider</code>.</p></div>
+<div class="card"><h3>llms.txt validation &amp; generation</h3><p>Verifies the <code># H1</code> heading, <code>&gt; summary</code> and structured Markdown links per the llms.txt specification, and generates <code>llms.txt</code> and <code>llms-full.txt</code>.</p></div>
+<div class="card"><h3>HTML &amp; schema audit</h3><p>Checks Schema.org <code>JSON-LD</code>, <code>&lt;title&gt;</code>, meta description, canonical tag, <code>&lt;h1&gt;</code> and semantic text-to-HTML ratio, then returns a 0–100 GEO readiness score.</p></div>
+</div></div></section>
+
+<section style="background:var(--bg2)"><div class="wrap">
+<div class="section-head"><h2>Agency Pro features</h2></div>
+<div class="grid two">
+<div class="card"><ul class="feat"><li><strong>White-label client audit reports</strong> in Markdown and standalone HTML (<code>--white-label "Your Agency" --format html</code>)</li></ul></div>
+<div class="card"><ul class="feat"><li><strong>CI/CD GEO score gates</strong> (<code>--min-score 80</code>) in GitHub Actions and local pipelines, with offline Ed25519 license verification</li></ul></div>
+</div></div></section>
+
+<section id="usage"><div class="wrap">
+<div class="section-head"><h2>CLI usage</h2></div>
+<pre><code># Audit a built site directory (free, JSON output with 0–100 score)
+npx llms-txt-radar .
+
+# Generate llms.txt and llms-full.txt
+npx llms-txt-radar . --generate --base-url https://yourdomain.com
+
+# Agency Pro: white-label HTML client report
+LLMS_RADAR_LICENSE_KEY="LRPRO...." npx llms-txt-radar . --white-label "Acme SEO Agency" --format html &gt; report.html
+
+# Agency Pro: fail CI if the GEO score is below 80
+LLMS_RADAR_LICENSE_KEY="LRPRO...." npx llms-txt-radar . --min-score 80</code></pre>
+<div class="section-head" style="margin-top:32px"><h2>GitHub Action</h2></div>
+<pre><code>- uses: vervegrid/llms-txt-radar@v1
+  with:
+    site-dir: './public'
+    min-score: '80'
+    white-label: 'Acme SEO Agency'
+    license-key: ${{ secrets.LLMS_RADAR_LICENSE_KEY }}</code></pre>
+</div></section>
+
+<section id="pricing" style="background:var(--bg2)"><div class="wrap">
+<div class="section-head"><h2>Pricing</h2></div>
+<div class="grid">
+<div class="card"><h3>Free CLI</h3><div class="price teal">$0</div><p>0–100 GEO readiness score, JSON output, and automatic <code>llms.txt</code> + <code>llms-full.txt</code> generator.</p></div>
+<div class="card"><h3>llms-txt-radar Agency Pro (Lifetime)</h3><div class="price teal">$79 <small>one-time</small></div><p>Branded white-label HTML &amp; Markdown client audit reports and CI <code>--min-score</code> enforcement via GitHub Action.</p><a class="btn teal" href="mailto:abtiurin@gmail.com?subject=llms-txt-radar%20Agency%20Pro%20(Lifetime)%20%2479">Get Agency Pro ($79)</a></div>
+<div class="card"><h3>llms-txt-radar Agency Pro (Monthly)</h3><div class="price teal">$29 <small>/ month</small></div><p>Ongoing agency reporting and CI gate for continuous client audits. Cancel anytime.</p><a class="btn teal" href="mailto:abtiurin@gmail.com?subject=llms-txt-radar%20Agency%20Pro%20(Monthly)%20%2429">Subscribe ($29/mo)</a></div>
+</div>
+<p class="note">To purchase, email <a href="mailto:abtiurin@gmail.com">abtiurin@gmail.com</a> and we will send checkout details. Online checkout is being finalized.</p>
+<p class="note">Checkout powered by Dodo Payments (Merchant of Record) — instant offline license delivery.</p>
+<p><a href="index.html#pricing">Compare all VerveGrid plans</a> · <a href="refund.html">14-day refund policy</a></p>
+</div></section>
+
+<section><div class="wrap">
+<div class="section-head"><h2>Support</h2><p>Licensing, installation or refund questions: <a href="mailto:abtiurin@gmail.com">abtiurin@gmail.com</a></p></div>
+</div></section>
+</main>
+<footer><div class="wrap"><div class="cols">
+<div><strong style="color:var(--text)">VerveGrid</strong> · Local-first developer tools by Aleksandr Tiurin, Dubai, UAE</div>
+<div><a href="verveguard.html">VerveGuard</a><a href="llms-txt-radar.html">llms-txt-radar</a><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a><a href="refund.html">Refund Policy</a><a href="mailto:abtiurin@gmail.com">Support</a></div>
+</div><p>© 2026 VerveGrid. Payments are processed by Dodo Payments as Merchant of Record. Support: <a href="mailto:abtiurin@gmail.com">abtiurin@gmail.com</a></p></div></footer>
+</body></html>

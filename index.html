@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VerveGrid — Local-first developer tools: VerveGuard &amp; llms-txt-radar</title>
+<meta name="description" content="VerveGrid builds local-first, zero-telemetry developer tools: VerveGuard AI security linter and llms-txt-radar GEO/AEO auditor.">
+<link rel="stylesheet" href="styles.css">
+</head><body>
+<header class="top"><div class="wrap">
+<a class="logo" href="index.html">Verve<span>Grid</span></a>
+<nav>
+<a href="verveguard.html">VerveGuard</a>
+<a href="llms-txt-radar.html">llms-txt-radar</a>
+<a href="index.html#pricing">Pricing</a>
+<a href="index.html#faq">FAQ</a>
+<a href="index.html#support">Support</a>
+</nav></div></header>
+<main>
+<section class="hero"><div class="wrap">
+<span class="badge">Local-first · Zero cloud telemetry</span>
+<h1>VerveGrid — developer tools that run entirely on your machine</h1>
+<p class="sub">VerveGrid builds compact, offline-first tools for AI-assisted software development. No accounts, no cloud uploads, no telemetry. Built by Aleksandr Tiurin, an independent developer in Dubai, UAE.</p>
+<a class="btn" href="#products">Explore products</a><a class="btn ghost" href="#pricing">See pricing</a>
+</div></section>
+
+<section id="products"><div class="wrap">
+<div class="section-head"><h2>Products</h2><p>Two focused command-line and editor tools with free cores and paid Pro features unlocked by an offline license key.</p></div>
+<div class="grid two">
+<div class="card"><span class="badge">VS Code · Open VSX · CLI</span><h3 style="margin-top:12px">VerveGuard</h3>
+<p>Security linter for AI coding setups. Scans <code>.cursorrules</code>, <code>CLAUDE.md</code>, <code>AGENTS.md</code>, <code>SKILL.md</code>, <code>mcp.json</code> and source code for leaked API secrets, hidden prompt injections in AI rule files, and unsafe MCP server configurations.</p>
+<ul class="feat"><li>Real-time IDE diagnostics and CLI scans</li><li>Pro: SARIF 2.1.0 export for CI and GitHub Code Scanning</li><li>Pro: Markdown audit reports and Git pre-commit hook</li><li>Offline Ed25519 license verification</li></ul>
+<p style="margin-top:14px"><strong>Pro from $19</strong> one-time · <strong>$49/year</strong> team</p>
+<a class="btn" href="verveguard.html">VerveGuard details</a></div>
+<div class="card"><span class="badge teal">CLI · GitHub Action</span><h3 style="margin-top:12px">llms-txt-radar</h3>
+<p>GEO/AEO readiness auditor for AI search. Checks <code>robots.txt</code> rules for AI crawlers (GPTBot, ClaudeBot, PerplexityBot and others), validates and generates <code>llms.txt</code>, audits JSON-LD and page metadata, and scores sites from 0 to 100.</p>
+<ul class="feat"><li>0–100 GEO readiness score and JSON output</li><li>Automatic <code>llms.txt</code> and <code>llms-full.txt</code> generation</li><li>Agency Pro: white-label HTML/Markdown client reports</li><li>Agency Pro: CI <code>--min-score</code> gate via GitHub Action</li></ul>
+<p style="margin-top:14px"><strong>Agency Pro from $79</strong> one-time · <strong>$29/month</strong></p>
+<a class="btn teal" href="llms-txt-radar.html">llms-txt-radar details</a></div>
+</div></div></section>
+
+<section id="pricing" style="background:var(--bg2)"><div class="wrap">
+<div class="section-head"><h2>Transparent pricing (USD)</h2><p>Both products have a free core. Paid plans unlock Pro features. Prices are in US dollars; applicable taxes are calculated at checkout.</p></div>
+<div class="tablewrap"><table>
+<thead><tr><th>Plan</th><th>Price</th><th>Billing</th><th>What's included</th></tr></thead>
+<tbody>
+<tr><td><strong>VerveGuard Pro (Lifetime)</strong></td><td>$19</td><td>One-time payment</td><td>VS Code / Open VSX / CLI security linter Pro: SARIF 2.1.0 CI export, Markdown audit reports, Git pre-commit hook, offline Ed25519 license, zero cloud telemetry.</td></tr>
+<tr><td><strong>VerveGuard Team (Annual)</strong></td><td>$49 / year</td><td>Annual subscription</td><td>Team Pro license for VerveGuard with all Pro features for your team.</td></tr>
+<tr><td><strong>llms-txt-radar Agency Pro (Lifetime)</strong></td><td>$79</td><td>One-time payment</td><td>CLI &amp; GitHub Action for GEO/AEO <code>llms.txt</code> compliance, white-label HTML/Markdown client reports, CI <code>--min-score</code> gate.</td></tr>
+<tr><td><strong>llms-txt-radar Agency Pro (Monthly)</strong></td><td>$29 / month</td><td>Monthly subscription</td><td>Ongoing agency reporting and CI gate for agencies running continuous client audits.</td></tr>
+</tbody></table></div>
+<p class="note">Online checkout is being finalized. To purchase a license now, email <a href="mailto:abtiurin@gmail.com?subject=VerveGrid%20license%20purchase">abtiurin@gmail.com</a> with the plan you want and we will send you checkout details.</p>
+<p class="note">Checkout powered by Dodo Payments (Merchant of Record) — instant offline license delivery.</p>
+</div></section>
+
+<section id="delivery"><div class="wrap">
+<div class="section-head"><h2>How licensing &amp; delivery works</h2></div>
+<ol class="steps">
+<li><strong>Checkout.</strong> You buy a license through a secure checkout operated by Dodo Payments, our Merchant of Record, which handles payment and applicable sales tax/VAT.</li>
+<li><strong>Instant digital delivery.</strong> Your license key is delivered digitally by email right after purchase — there is nothing physical to ship.</li>
+<li><strong>Offline activation.</strong> Paste the key into the tool (or set it as an environment / CI secret). The key is verified locally with an Ed25519 signature, so activation works offline and in air-gapped CI.</li>
+<li><strong>Support.</strong> Lost your key or need help? Email <a href="mailto:abtiurin@gmail.com">abtiurin@gmail.com</a> with your order ID and purchase email.</li>
+</ol>
+</div></section>
+
+<section id="faq" style="background:var(--bg2)"><div class="wrap">
+<div class="section-head"><h2>FAQ</h2></div>
+<details><summary>Do VerveGuard or llms-txt-radar send my code or data anywhere?</summary><p>No. Both tools run 100% locally on your machine or CI runner and include no telemetry or cloud upload.</p></details>
+<details><summary>Do I need an internet connection to use a Pro license?</summary><p>No. License keys are verified offline using Ed25519 signatures.</p></details>
+<details><summary>What is the difference between a lifetime license and a subscription?</summary><p>A lifetime license (VerveGuard Pro $19, llms-txt-radar Agency Pro $79) is a one-time payment. VerveGuard Team ($49/year) and llms-txt-radar Agency Pro Monthly ($29/month) are recurring subscriptions that you can cancel anytime.</p></details>
+<details><summary>Who processes my payment?</summary><p>Payments are processed by Dodo Payments as Merchant of Record. Dodo Payments appears on your receipt and handles payment processing and applicable taxes.</p></details>
+<details><summary>Can I get a refund?</summary><p>Yes. We offer a full refund within 14 days of purchase for one-time licenses and subscriptions. See the <a href="refund.html">Refund Policy</a>.</p></details>
+<details><summary>Where do I install the tools?</summary><p>VerveGuard runs as a VS Code / Open VSX extension and as a CLI (<code>npx verveguard .</code>). llms-txt-radar runs as a CLI (<code>npx llms-txt-radar</code>) and as a GitHub Action. See each product page for examples.</p></details>
+</div></section>
+
+<section id="support"><div class="wrap">
+<div class="section-head"><h2>Contact &amp; support</h2><p>Questions about licensing, installation, refunds or billing? We usually reply within 1–2 business days.</p></div>
+<div class="card"><p><strong>Email:</strong> <a href="mailto:abtiurin@gmail.com">abtiurin@gmail.com</a><br>
+<strong>Operator:</strong> VerveGrid, operated by Aleksandr Tiurin, independent developer, Dubai, United Arab Emirates.</p>
+<a class="btn" href="mailto:abtiurin@gmail.com?subject=VerveGrid%20support">Email support</a></div>
+</div></section>
+</main>
+<footer><div class="wrap"><div class="cols">
+<div><strong style="color:var(--text)">VerveGrid</strong> · Local-first developer tools by Aleksandr Tiurin, Dubai, UAE</div>
+<div><a href="verveguard.html">VerveGuard</a><a href="llms-txt-radar.html">llms-txt-radar</a><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a><a href="refund.html">Refund Policy</a><a href="mailto:abtiurin@gmail.com">Support</a></div>
+</div><p>© 2026 VerveGrid. Payments are processed by Dodo Payments as Merchant of Record. Support: <a href="mailto:abtiurin@gmail.com">abtiurin@gmail.com</a></p></div></footer>
+</body></html>
