@@ -1,0 +1,23 @@
+# VerveGrid
+
+> VerveGrid is a developer-tools publisher offering local AI configuration security scanning, AI-search readiness auditing, and a separate marketplace catalog of data APIs and Actors.
+
+## Developer tools
+
+- [VerveGuard AI Config Scanner](https://plugins.jetbrains.com/plugin/37582-verveguard-ai-config-scanner): Published JetBrains plugin for local inspection of AI rule and MCP configuration files. See the listing for current compatibility and features.
+- [VerveGuard documentation](https://vervegrid.avoinvestgroup.com/verveguard.html): Product scope, usage and licensing.
+- [llms-txt-radar documentation](https://vervegrid.avoinvestgroup.com/llms-txt-radar.html): Documented GEO/AEO readiness audits, llms.txt validation and agency reports. Confirm current installation availability.
+
+## Data marketplace listings
+
+- [VerveGrid Live Signals](https://rapidapi.com/vervegrid/api/vervegrid-live-signals): RapidAPI catalog. Review official endpoint, plan and usage details in the listing.
+- [VerveGrid Data](https://apify.com/vervegrid): Published Apify profile. Review Actor descriptions, prices, data rights and coverage before use.
+
+## Purchase and support
+
+- [Pricing and support](https://vervegrid.avoinvestgroup.com/#pricing): For software license availability and payment details, contact the support address shown on this page. Marketplace billing is separate.
+- [Software terms of service](https://vervegrid.avoinvestgroup.com/terms.html)
+- [Privacy policy](https://vervegrid.avoinvestgroup.com/privacy.html)
+- [Refund policy](https://vervegrid.avoinvestgroup.com/refund.html)
+
+Security scans and AI-readiness assessments are automated checks, not guarantees. Public-source access does not by itself confer commercial redistribution rights.
