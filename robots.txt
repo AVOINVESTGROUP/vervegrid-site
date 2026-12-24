@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://vervegrid.avoinvestgroup.com/sitemap.xml
