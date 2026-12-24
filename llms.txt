@@ -10,6 +10,7 @@
 
 ## Data marketplace listings
 
+- [GCC hiring signals evaluation guide](https://github.com/AVOINVESTGROUP/vervegrid-site/blob/main/gcc-hiring-signals.md): Dated, source-linked Saudi vacancy sample and how to evaluate the feed.
 - [VerveGrid Live Signals](https://rapidapi.com/vervegrid/api/vervegrid-live-signals): RapidAPI catalog. Review official endpoint, plan and usage details in the listing.
 - [VerveGrid Data](https://apify.com/vervegrid): Published Apify profile. Review Actor descriptions, prices, data rights and coverage before use.
 
