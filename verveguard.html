@@ -2,7 +2,7 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>VerveGuard — AI Rules, MCP &amp; Secret Security Linter | VerveGrid</title>
-<meta name="description" content="VerveGuard is a local-first security linter for AI coding rules, MCP configs and leaked secrets, for VS Code, Open VSX and CLI.">
+<meta name="description" content="VerveGuard AI configuration security scanner: published JetBrains listing and documented workflows for AI rules, MCP configs and secret exposure.">
 <link rel="stylesheet" href="styles.css">
 </head><body>
 <header class="top"><div class="wrap">
@@ -16,14 +16,14 @@
 </nav></div></header>
 <main>
 <section class="hero"><div class="wrap">
-<span class="badge">VerveGrid Security Tools · 100% Offline</span>
-<h1>VerveGuard — stop AI rule prompt injections, unsafe MCP configs &amp; secret leaks</h1>
-<p class="sub">VerveGuard scans <code>.cursorrules</code>, <code>CLAUDE.md</code>, <code>AGENTS.md</code>, <code>SKILL.md</code>, <code>mcp.json</code> and code locally inside VS Code, Cursor, Open VSX-based editors and CI. Zero cloud uploads. Zero telemetry.</p>
+<span class="badge">VerveGrid Security Tools · Published JetBrains plugin</span>
+<h1>VerveGuard — inspect AI rules, unsafe MCP configs &amp; secret exposure</h1>
+<p class="sub">VerveGuard scans <code>.cursorrules</code>, <code>CLAUDE.md</code>, <code>AGENTS.md</code>, <code>SKILL.md</code>, <code>mcp.json</code> locally in the published JetBrains plugin. Other integrations are described below as documented workflows; confirm current availability. Automated findings require review and are not a security guarantee.</p>
 <a class="btn" href="https://plugins.jetbrains.com/plugin/37582-verveguard-ai-config-scanner">Install JetBrains plugin</a><a class="btn ghost" href="#pricing">See pricing</a><a class="btn ghost" href="#usage">Usage examples</a>
 </div></section>
 
 <section><div class="wrap">
-<div class="section-head"><h2>What it catches (free core)</h2></div>
+<div class="section-head"><h2>Documented detection categories</h2></div>
 <div class="grid">
 <div class="card"><h3>Hardcoded API secrets</h3><p>OpenAI, Anthropic, xAI, AWS, GitHub personal access tokens, Stripe live keys and private key blocks committed into code or config files.</p></div>
 <div class="card"><h3>Prompt injection in AI rules</h3><p>Hidden Unicode BiDi and zero-width characters, prompt-override directives, remote <code>curl | bash</code> pipe-to-shell traps and sensitive <code>~/.ssh</code> / <code>~/.aws</code> path references in AI rule files.</p></div>
@@ -31,7 +31,7 @@
 </div></div></section>
 
 <section style="background:var(--bg2)"><div class="wrap">
-<div class="section-head"><h2>Pro features</h2></div>
+<div class="section-head"><h2>Documented Pro features</h2><p>Confirm the license features for your specific package and IDE.</p></div>
 <div class="grid two">
 <div class="card"><ul class="feat"><li><strong>SARIF 2.1.0 export</strong> for GitHub Code Scanning and CI security dashboards (<code>--sarif</code>)</li><li><strong>Markdown audit reports</strong> for client and compliance reviews (<code>--markdown</code>)</li></ul></div>
 <div class="card"><ul class="feat"><li><strong>Git pre-commit hook</strong> generator that blocks secret leaks before commit</li><li><strong>Offline Ed25519 license verification</strong> — works in air-gapped environments, zero telemetry</li></ul></div>
@@ -52,12 +52,12 @@ VERVEGUARD_LICENSE_KEY="VGPRO...." npx verveguard . --markdown &gt; verveguard-r
 <section id="pricing" style="background:var(--bg2)"><div class="wrap">
 <div class="section-head"><h2>Pricing</h2></div>
 <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(250px,1fr))">
-<div class="card"><h3>Free Core</h3><div class="price">$0</div><p>Real-time IDE diagnostics and CLI JSON scans for API secrets, prompt injections and unsafe MCP configs.</p></div>
-<div class="card"><h3>VerveGuard Pro (Lifetime)</h3><div class="price">$19 <small>one-time</small></div><p>Offline Ed25519 license unlocking SARIF 2.1.0 CI export, Markdown audit reports and the Git pre-commit hook.</p><a class="btn" href="mailto:abtiurin@gmail.com?subject=VerveGuard%20Pro%20(Lifetime)%20%2419">Get Pro ($19)</a></div>
-<div class="card"><h3>VerveGuard Team (Annual)</h3><div class="price">$49 <small>/ year</small></div><p>Team Pro license with all Pro features for your team, billed annually. Cancel anytime.</p><a class="btn" href="mailto:abtiurin@gmail.com?subject=VerveGuard%20Team%20(Annual)%20%2449">Get Team ($49/yr)</a></div>
+<div class="card"><h3>Free Core</h3><div class="price">$0</div><p>The published JetBrains plugin provides local diagnostics and project-level inspection for AI configuration files.</p></div>
+<div class="card"><h3>VerveGuard Pro (Lifetime)</h3><div class="price">$19 <small>one-time</small></div><p>Documented Pro plan. Confirm current feature and license availability before payment.</p><a class="btn" href="mailto:abtiurin@gmail.com?subject=VerveGuard%20Pro%20(Lifetime)%20%2419">Request Pro availability ($19)</a></div>
+<div class="card"><h3>VerveGuard Team (Annual)</h3><div class="price">$49 <small>/ year</small></div><p>Documented annual team plan. Confirm current availability, team scope and cancellation terms.</p><a class="btn" href="mailto:abtiurin@gmail.com?subject=VerveGuard%20Team%20(Annual)%20%2449">Request Team availability ($49/yr)</a></div>
 </div>
-<p class="note">To purchase, email <a href="mailto:abtiurin@gmail.com">abtiurin@gmail.com</a> and we will send checkout details. Online checkout is being finalized.</p>
-<p class="note">Checkout powered by Dodo Payments (Merchant of Record) — instant offline license delivery.</p>
+<p class="note">To request current license availability, email <a href="mailto:abtiurin@gmail.com">abtiurin@gmail.com</a>. Online checkout and license delivery are not yet confirmed.</p>
+<p class="note">Please wait for confirmed purchase instructions and product compatibility details before making any payment.</p>
 <p><a href="index.html#pricing">Compare all VerveGrid plans</a> · <a href="refund.html">14-day refund policy</a></p>
 </div></section>
 
@@ -68,5 +68,5 @@ VERVEGUARD_LICENSE_KEY="VGPRO...." npx verveguard . --markdown &gt; verveguard-r
 <footer><div class="wrap"><div class="cols">
 <div><strong style="color:var(--text)">VerveGrid</strong> · Local-first developer tools by Aleksandr Tiurin, Dubai, UAE</div>
 <div><a href="verveguard.html">VerveGuard</a><a href="llms-txt-radar.html">llms-txt-radar</a><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a><a href="refund.html">Refund Policy</a><a href="mailto:abtiurin@gmail.com">Support</a></div>
-</div><p>© 2026 VerveGrid. Payments are processed by Dodo Payments as Merchant of Record. Support: <a href="mailto:abtiurin@gmail.com">abtiurin@gmail.com</a></p></div></footer>
+</div><p>© 2026 VerveGrid. Contact for current licensing and payment information: <a href="mailto:abtiurin@gmail.com">abtiurin@gmail.com</a></p></div></footer>
 </body></html>
