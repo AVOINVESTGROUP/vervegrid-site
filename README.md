@@ -25,6 +25,7 @@ Readiness checks do not guarantee indexing, inclusion in AI answers, ranking or 
 
 The separate VerveGrid marketplace catalog lists APIs and Actors for company-level hiring signals and market analytics. Review each marketplace's current endpoint details, source coverage, pricing, usage limits and licensing before using a product.
 
+- [GCC hiring signals: real dated Saudi sample and evaluation guide](gcc-hiring-signals.md)
 - [VerveGrid Live Signals on RapidAPI](https://rapidapi.com/vervegrid/api/vervegrid-live-signals)
 - [VerveGrid Data on Apify](https://apify.com/vervegrid)
 
