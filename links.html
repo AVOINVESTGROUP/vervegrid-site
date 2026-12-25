@@ -6,6 +6,56 @@
 <meta property="og:type" content="website"><meta property="og:title" content="AVO product catalogue | Business Workflow Kits &amp; VerveGrid"><meta property="og:description" content="Browse business workflow kits and developer resources; access the full AVO Invest Group directory."><meta property="og:url" content="https://vervegrid.avoinvestgroup.com/links.html">
 <style>
 :root{color-scheme:dark;--bg:#07111f;--panel:#101f32;--border:#2b4056;--text:#f0f5fc;--muted:#afc0d1;--accent:#79e4d7;--gold:#efd094}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 30% 0,#173747 0%,#07111f 40%);color:var(--text);font:16px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:720px;margin:auto;padding:28px 16px 56px}.hero{text-align:center;padding:24px 0 18px}.mark{display:inline-flex;align-items:center;justify-content:center;width:72px;height:72px;border-radius:23px;border:1px solid #79948f;background:linear-gradient(145deg,#1c4050,#10253a);font-weight:800;letter-spacing:.08em;color:var(--accent);font-size:22px;box-shadow:0 10px 30px #0009}.eyebrow{text-transform:uppercase;color:var(--accent);font-size:12px;letter-spacing:.12em;font-weight:700;margin:16px 0 4px}h1{font-size:clamp(25px,6vw,37px);line-height:1.15;letter-spacing:-.04em;margin:10px 0}h2{font-size:22px;line-height:1.25;margin:0 0 5px}h3{font-size:17px;line-height:1.35;margin:0}p{color:var(--muted);margin:8px 0;font-size:15px}.hero p{max-width:450px;margin:10px auto}.jump{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:22px 0 5px}.jump a{min-height:44px;padding:10px 13px;border:1px solid var(--border);background:#102033;border-radius:30px;text-decoration:none;color:var(--text);font-size:13px;font-weight:600}.section{margin-top:34px}.section-caption{margin:3px 0 15px}.product,.resource{background:var(--panel);border:1px solid var(--border);border-radius:16px;padding:16px;margin:10px 0}.featured{border-color:#5faeab;box-shadow:0 0 24px #58b5b017}.product-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}.price{font-weight:750;font-size:18px;color:var(--gold);white-space:nowrap}.product p,.resource p{font-size:14px;margin:6px 0 13px}.buttons{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}.buy,.alternate,.social{display:flex;align-items:center;justify-content:center;text-align:center;font-size:14px;text-decoration:none;font-weight:650;border-radius:10px;min-height:44px;padding:10px 12px;overflow-wrap:anywhere}.buy{background:var(--accent);color:#052b2a;border:1px solid var(--accent)}.alternate,.social{color:var(--text);border:1px solid #3a536d;background:#192b40}.buy:hover{background:#acf4ea}.alternate:hover,.social:hover,.jump a:hover{background:#253d52}a:focus-visible{outline:3px solid #fff;outline-offset:3px}.social-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:9px}.store-note{font-size:13px;line-height:1.5}.store-note a,footer a{color:var(--accent);text-underline-offset:2px}footer{font-size:13px;color:var(--muted);text-align:center;margin-top:32px;padding-top:18px;border-top:1px solid var(--border)}@media(min-width:480px){.buttons{grid-template-columns:minmax(0,1.1fr) minmax(0,0.9fr)}.social-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* AIG v5 visual family — existing destination, anchors and UTM logic retained. */
+:root{
+  --bg:#050f0c;--panel:#0e2119;--border:rgba(234,228,214,.15);
+  --border-strong:rgba(234,228,214,.25);--text:#e6e9e4;--muted:#aab9b1;
+  --accent:#f1d398;--gold:#d9ae5f;--heading:#f3f1ea;--ink:#1a1306;
+  --gold-gradient:linear-gradient(135deg,#f6dfa8 0%,#d9ae5f 45%,#bd9149 100%);
+  --glass:linear-gradient(155deg,rgba(255,255,255,.055),rgba(255,255,255,.018));
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+body{
+  margin:0;
+  color:var(--text);
+  background:radial-gradient(ellipse 580px 440px at 75% 4%,rgba(30,138,99,.15),transparent 75%),radial-gradient(ellipse 450px 260px at 18% 0%,rgba(217,174,95,.075),transparent 78%),var(--bg);
+  font:16.5px/1.6 Onest,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+}
+main{max-width:780px;padding:clamp(24px,5vw,52px) clamp(16px,3.4vw,30px) 60px}
+.hero{position:relative;isolation:isolate;padding:24px 4px 25px;border-bottom:1px solid var(--border)}
+.hero::before{
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background-image:linear-gradient(rgba(234,228,214,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(234,228,214,.05) 1px,transparent 1px);
+  background-size:48px 48px;mask-image:radial-gradient(ellipse 78% 80% at 50% 8%,#000,transparent 86%);
+}
+.mark{width:72px;height:72px;border-radius:24px;border:1px solid rgba(241,211,152,.32);background:linear-gradient(155deg,rgba(217,174,95,.12),rgba(30,138,99,.07));color:var(--accent);font-weight:650;box-shadow:0 15px 42px -16px rgba(217,174,95,.45)}
+.eyebrow{color:var(--accent);font-family:var(--mono);font-weight:500;font-size:12px;letter-spacing:.05em}
+h1,h2,h3{color:var(--heading);font-weight:600;letter-spacing:-.035em}
+h1{font-size:clamp(30px,5.2vw,46px);line-height:1.1;margin:13px 0}
+h2{font-size:clamp(24px,3.5vw,32px);line-height:1.2}
+h3{font-size:19px;line-height:1.3}
+p{color:var(--muted);font-size:15.5px}
+.hero p{max-width:580px}
+.jump a{background:rgba(255,255,255,.035);border-color:var(--border);color:var(--text);border-radius:999px}
+.section{margin-top:46px;scroll-margin-top:15px}
+.product,.resource{background:var(--glass),#081814;border:1px solid var(--border);border-radius:20px;padding:clamp(18px,3.5vw,26px);margin:12px 0;box-shadow:0 14px 36px rgba(0,0,0,.10)}
+.featured{border-color:rgba(241,211,152,.42);box-shadow:0 12px 38px -22px rgba(217,174,95,.46)}
+.product p,.resource p{color:#c4cec7;line-height:1.6}
+.price{color:var(--accent);font-size:19px;font-weight:650;letter-spacing:0}
+.buttons{gap:9px}
+.buy,.alternate,.social{border-radius:999px;font-size:14px;font-weight:600;min-height:48px;padding:10px 15px;border:1px solid var(--border-strong);line-height:1.4;transition:background .22s,color .22s,border-color .22s}
+.buy{color:var(--ink);background:var(--gold-gradient);border-color:rgba(246,223,168,.42);box-shadow:0 10px 30px -16px rgba(217,174,95,.65)}
+.buy:hover{background:linear-gradient(135deg,#fff0c4,#eac77f 55%,#cca15a);color:var(--ink)}
+.alternate,.social{background:rgba(255,255,255,.035);color:var(--heading)}
+.alternate:hover,.social:hover,.jump a:hover{background:rgba(255,255,255,.075);border-color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.store-note{font-size:13.5px;line-height:1.6}
+.store-note a,footer a{color:var(--accent)}
+footer{border-color:var(--border);color:var(--muted);margin-top:46px;padding-top:24px}
+@media(max-width:480px){body{font-size:16px}.hero{padding-top:13px}.section{margin-top:35px}.product-head{gap:8px}.product-head h3{min-width:0}.price{font-size:18px}.buy,.alternate,.social{min-height:48px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
 </style></head><body><main>
 <header class="hero"><div class="mark" aria-hidden="true">AVO</div><div class="eyebrow">AVO product catalogue</div><h1>Business Workflow Kits &amp; VerveGrid</h1><p>Shop downloadable business templates and discover developer tools. For all AVO Invest Group services, projects, products and official channels, visit the corporate directory.</p><div class="buttons" style="max-width:440px;margin:18px auto 0"><a class="buy" href="https://avoinvestgroup.com/ru/links">Все ссылки AVO · RU</a><a class="alternate" href="https://avoinvestgroup.com/en/links">All AVO links · EN</a></div><nav class="jump" aria-label="Page sections"><a href="#business-kits">Shop kits</a><a href="#vervegrid">Developer tools</a><a href="#community">AVO channels</a></nav></header>
 <section class="section" id="business-kits" aria-labelledby="kits-heading"><p class="eyebrow">01 / Digital products</p><h2 id="kits-heading">Business Workflow Kits</h2><p class="section-caption">Practical templates for small businesses and freelancers. Prices shown in USD.</p>
